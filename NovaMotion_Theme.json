@@ -1,0 +1,7 @@
+{
+  "name": "NovaMotion Automotive",
+  "dataColors": ["#2563EB", "#14B8A6", "#14243C", "#60A5FA", "#94A3B8", "#F59E0B", "#DC2626", "#16A34A"],
+  "background": "#F1F5F9",
+  "foreground": "#14243C",
+  "tableAccent": "#2563EB"
+}
